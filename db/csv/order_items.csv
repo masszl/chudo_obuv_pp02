@@ -1,0 +1,6 @@
+order_item_id;order_id;stock_item_id;quantity;unit_price
+1;1;2;1;9500
+2;1;4;1;8000
+3;2;3;2;9500
+4;3;7;1;4125
+5;4;10;1;12000

@@ -1,0 +1,5 @@
+user_id;last_name;first_name;middle_name;login;role_id
+1;Иванов;Иван;Иванович;admin;1
+2;Петров;Александр;Олегович;manager;2
+3;Сидоров;Максим;Андреевич;user;3
+4;Смирнова;Анна;Игоревна;smirnova;3

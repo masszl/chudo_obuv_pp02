@@ -1,0 +1,7 @@
+product_id;category;subcategory;manufacturer;name;image_path;composition;description;price
+1;Кроссовки;Повседневные;Nike;Air Max 90;;Текстиль;Повседневные кроссовки;9500
+2;Кроссовки;Повседневные;Adidas;Campus;;Замша;Удобные кроссовки;8000
+3;Кеды;Классические;Converse;Chuck Taylor;;Текстиль;Классические кеды;5500
+4;Ботинки;Зимние;Timberland;Classic;;Кожа;Зимние ботинки;12000
+5;Кроссовки;Спортивные;Puma;Suede;;Замша;Спортивная обувь;6500
+6;Туфли;Классические;ECCO;Citytray;;Кожа;Мужские туфли;10500
